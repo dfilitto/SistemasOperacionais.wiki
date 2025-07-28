@@ -18,4 +18,4 @@ Aqui estão as principais seções da nossa Wiki. Comece por aqui!
     * [[3. Estrutura-dos-Sistemas-Operacionais]]
 
 * **Projetos Práticos**
-    * [[4-‐-Estrutura-dos-Sistemas-Operacionais]]
+    * [[Projeto Pratico - Simulador de SO em Lote]]
