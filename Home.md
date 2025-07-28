@@ -10,12 +10,13 @@ O objetivo desta Wiki é fornecer um material de consulta claro, organizado e se
 
 Aqui estão as principais seções da nossa Wiki. Comece por aqui!
 
-* **Aula 01: Introdução aos Sistemas Operacionais**
+#### Módulo 1: Fundamentos e Estrutura
+* **Aula 01: Introdução**
     * [[1. O que é um Sistema Operacional?|1-O-que-e-um-Sistema-Operacional]]
     * [[2. A História dos Sistemas Operacionais|2-A-Historia-dos-Sistemas-Operacionais]]
+* **Aula 02: Estrutura do SO**
+    * [[3. Estrutura dos Sistemas Operacionais|2-Estrutura-dos-Sistemas-Operacionais]]
 
-* **Aula 02: Estrutura dos Sistemas Operacionais**
-    * [[3.-Estrutura‐dos‐Sistemas‐Operacionais]]
-
-* **Projetos Práticos**
-    * [[Projeto-Pratico-‐-Simulador-de-SO-em-Lote]]
+#### Projetos Práticos
+* [[Projeto 1: Simulador de SO em Lote|3-Projeto-Pratico-Simulador-de-SO-em-Lote]]
+* [[Projeto 2: Meu Pequeno Shell (System Calls)|4-Projeto-Pratico-Meu-Pequeno-Shell]]
