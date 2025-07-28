@@ -10,11 +10,12 @@ O objetivo desta Wiki é fornecer um material de consulta claro, organizado e se
 
 Aqui estão as principais seções da nossa Wiki. Comece por aqui!
 
-* **[[1. O que é um Sistema Operacional?|1-O-que-e-um-Sistema-Operacional]]**
-    * *Entenda as duas visões fundamentais que definem um SO: a de Máquina Estendida e a de Gerenciador de Recursos.*
+* **Aula 01: Introdução aos Sistemas Operacionais**
+    * [[1. O que é um Sistema Operacional?|1-O-que-e-um-Sistema-Operacional]]
+    * [[2. A História dos Sistemas Operacionais|2-A-Historia-dos-Sistemas-Operacionais]]
 
-* **[[2. A História dos Sistemas Operacionais|2-A-Historia-dos-Sistemas-Operacionais]]**
-    * *Faça uma viagem no tempo, desde os computadores a válvulas até os sistemas complexos que rodam em nossos bolsos hoje.*
+* **Aula 02: Estrutura dos Sistemas Operacionais**
+    * [[3. Estrutura dos Sistemas Operacionais|2-Estrutura-dos-Sistemas-Operacionais]]
 
-* **[[3. Projeto Prático: Simulador de SO em Lote|3-Projeto-Pratico-Simulador-de-SO-em-Lote]]**
-    * *Coloque a mão na massa! Aqui você encontrará o guia completo para desenvolver, em C#, nosso primeiro projeto prático: um simulador de um sistema operacional Batch.*
+* **Projetos Práticos**
+    * [[4. Projeto Prático: Simulador de SO em Lote|3-Projeto-Pratico-Simulador-de-SO-em-Lote]]
