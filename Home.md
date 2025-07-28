@@ -15,7 +15,7 @@ Aqui estão as principais seções da nossa Wiki. Comece por aqui!
     * [[2. A História dos Sistemas Operacionais|2-A-Historia-dos-Sistemas-Operacionais]]
 
 * **Aula 02: Estrutura dos Sistemas Operacionais**
-    * [[3. Estrutura-dos-Sistemas-Operacionais]]
+    * [[3.-Estrutura‐dos‐Sistemas‐Operacionais]]
 
 * **Projetos Práticos**
     * [[Projeto-Pratico-‐-Simulador-de-SO-em-Lote]]
